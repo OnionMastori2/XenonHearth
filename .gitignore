@@ -1,0 +1,9 @@
+gen/
+media/disc/
+lib/
+build/
+package/
+.vs/
+*.user
+__pycache__/
+dist/

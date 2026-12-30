@@ -1,0 +1,24 @@
+{
+  "title_id": "584807CC",
+  "name": "Magic Knight Rayearth",
+  "display_name": "Magic Knight Rayearth",
+  "publisher": "Homebrew",
+  "description": "Three schoolgirls on a field trip to Tokyo Tower are called to the world of Cefiro. Become the Magic Knights, wake the Rune-Gods and rescue Princess Emerald!",
+  "version": [1, 2, 0, 0],
+  "genres": ["116010000", "116070000"],
+  "rating": { "system": "esrb", "image": "ESRB_T.PNG", "text": "Animated Violence, Mild Language, Suggestive Themes" },
+  "achievements": [
+    { "id": 1,  "g": 5,  "icon": "knights1", "badge": 412324, "name": "Welcome to Cefiro, Magic Knights!", "done": "Received your first weapons.", "how": "Get your first weapons.", "source": "RetroAchievements" },
+    { "id": 2,  "g": 10, "icon": "squall", "badge": 412328,   "name": "Blown by the Wind", "done": "Learned Fuu's Green Squall.", "how": "Get Fuu's Green Squall.", "source": "RetroAchievements" },
+    { "id": 3,  "g": 15, "icon": "hikaru2", "badge": 412331,  "name": "Hikaru's Kindness", "done": "Raised Hikaru's weapon to Lv. 2.", "how": "Get Hikaru's weapon to Lv. 2.", "source": "RetroAchievements" },
+    { "id": 4,  "g": 15, "icon": "umi2", "badge": 412342,     "name": "Umi's Mellow Nature", "done": "Raised Umi's weapon to Lv. 2.", "how": "Get Umi's weapon to Lv. 2.", "source": "RetroAchievements" },
+    { "id": 5,  "g": 15, "icon": "fuu2", "badge": 412339,     "name": "The Heart of a Young Maiden", "done": "Raised Fuu's weapon to Lv. 2.", "how": "Get Fuu's weapon to Lv. 2.", "source": "RetroAchievements" },
+    { "id": 6,  "g": 15, "icon": "wind", "badge": 412355,     "name": "You May Float Too", "done": "Learned Fuu's Protective Wind.", "how": "Get Fuu's Protective Wind.", "source": "RetroAchievements" },
+    { "id": 7,  "g": 20, "icon": "hikaru3", "badge": 412360,  "name": "A Knight's Destiny", "done": "Raised Hikaru's weapon to Lv. 3.", "how": "Get Hikaru's weapon to Lv. 3.", "source": "RetroAchievements" },
+    { "id": 8,  "g": 20, "icon": "umi3", "badge": 412346,     "name": "Umi's Kind-hearted Gesture", "done": "Raised Umi's weapon to Lv. 3.", "how": "Get Umi's weapon to Lv. 3.", "source": "RetroAchievements" },
+    { "id": 9,  "g": 20, "icon": "fuu3", "badge": 412354,     "name": "We're the Magic Knights!", "done": "Raised Fuu's weapon to Lv. 3.", "how": "Get Fuu's weapon to Lv. 3.", "source": "RetroAchievements" },
+    { "id": 10, "g": 20, "icon": "magic", "badge": 412377,    "name": "Masters of Magic", "done": "All three knights know every spell.", "how": "Learn all three spells with every knight.", "source": "new" },
+    { "id": 11, "g": 15, "icon": "jewels",   "name": "A Queen's Ransom", "done": "Carried 999 jewels.", "how": "Carry 999 jewels at once.", "source": "new" },
+    { "id": 12, "g": 30, "icon": "ending", "badge": 412368,   "name": "Legend of Cefiro", "done": "Finished the story.", "how": "Finish the story.", "source": "new" }
+  ]
+}
